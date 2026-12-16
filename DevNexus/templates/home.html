@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevNexus | Desenvolvimento de Software</title>
+
+    <link rel="stylesheet" href="../static/home.css">
+</head>
+
+<body class="body-home">
+
+    <!-- CABEÇALHO DA PÁGINA -->
+    <header>
+        <nav>
+
+            <a href="/" class="logo">
+                &lt;/&gt; Dev<span>Nexus</span>
+            </a>
+
+            <!-- BARRA DE NAVEGAÇÃO -->
+            <div class="menu">
+                <a href="/" class="ativo">Home</a>
+                <a href="/sobre">Sobre</a>
+                <a href="/produtos">Produtos</a>
+                <a href="/servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <a href="#contato" class="botao-menu">
+                Solicitar Orçamento →
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="banner">
+
+            <div class="banner-texto">
+
+                <span class="etiqueta">
+                    ● Desenvolvimento de Software
+                </span>
+
+                <h1>
+                    Transforme suas<br>
+                    ideias em soluções<br>
+                    <span>inovadoras.</span>
+                </h1>
+
+                <p>
+                    Na DevNexus, desenvolvemos softwares de alta
+                    qualidade, escaláveis e sob medida para o seu negócio.
+                </p>
+
+                <div class="botoes">
+                    <a href="/servicos" class="botao-azul">
+                        Conheça nossos serviços →
+                    </a>
+
+                    <a href="/sobre" class="botao-secundario">
+                        ▷ Sobre a DevNexus
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="banner-imagem">
+                <img src="{{ url_for('static', filename='img/notebook.png') }}"
+                    alt="Notebook com código de programação">
+            </div>
+
+        </section>
+
+        <!-- DIFERENCIAIS -->
+        <section class="diferenciais">
+
+            <div class="card">
+                <div class="icone">ϟ</div>
+                <div>
+                    <h3>Alta Performance</h3>
+                    <p>Soluções rápidas e eficientes para o seu projeto.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icone">◇</div>
+                <div>
+                    <h3>Segurança</h3>
+                    <p>Seus dados protegidos com as melhores práticas.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icone">&lt;/&gt;</div>
+                <div>
+                    <h3>Código de Qualidade</h3>
+                    <p>Desenvolvimento limpo e escalável.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icone">☏</div>
+                <div>
+                    <h3>Suporte Especializado</h3>
+                    <p>Acompanhamento em todas as etapas do projeto.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SOBRE A EMPRESA -->
+        <section class="sobre-home">
+
+            <div class="sobre-imagem">
+                <img src="{{ url_for('static', filename='img/escritorio.png') }}"
+                    alt="Escritório de desenvolvimento">
+            </div>
+
+            <div class="sobre-texto">
+
+                <span class="etiqueta">● Sobre a DevNexus</span>
+
+                <h2>
+                    Inovação e tecnologia<br>
+                    para um futuro <span>melhor.</span>
+                </h2>
+
+                <p>
+                    Somos uma empresa de desenvolvimento de software
+                    focada em entregar soluções inteligentes, eficientes
+                    e escaláveis, ajudando nossos clientes a alcançarem
+                    seus objetivos com tecnologia de ponta.
+                </p>
+
+                <a href="/sobre" class="botao-azul">
+                    Saiba mais →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section class="servicos-home" id="servicos">
+
+            <span class="etiqueta">● O que fazemos</span>
+
+            <h2>Nossos <span>Serviços</span></h2>
+
+            <p class="descricao">
+                Tecnologia e inovação para impulsionar o seu negócio.
+            </p>
+
+            <div class="servicos-cards">
+
+                <div class="servico-card">
+                    <div class="icone">&lt;/&gt;</div>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Criação de sites modernos, rápidos e responsivos.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="icone">▣</div>
+                    <h3>Sistemas Personalizados</h3>
+                    <p>Sistemas desenvolvidos conforme suas necessidades.</p>
+                </div>
+
+                <div class="servico-card">
+                    <div class="icone">⌘</div>
+                    <h3>Aplicações</h3>
+                    <p>Soluções digitais para facilitar seus processos.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contato-home" id="contato">
+
+            <h2>
+                Vamos tirar sua ideia do <span>papel?</span>
+            </h2>
+
+            <p>
+                Entre em contato e vamos desenvolver algo incrível juntos.
+            </p>
+
+            <a href="mailto:contato@devnexus.com" class="botao-azul">
+                Entre em contato →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer>
+
+        <a href="/" class="logo">
+            &lt;/&gt; Dev<span>Nexus</span>
+        </a>
+
+        <p>&copy; {{ anoAtual }} - Todos os direitos reservados.</p>
+
+    </footer>
+
+</body>
+</html>
