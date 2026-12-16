@@ -26,6 +26,14 @@ def servicos():
 def contato():
     return render_template('contato.html', anoAtual=2026)
 
+@app.route('/porfolio')
+def portifolio():
+    return render_template('portfolio.html', anoAtual=2026)
+
+@app.route('/equipe')
+def equipe():
+    return render_template('equipe.html', anoAtual=2026)
+
 # FAZ O app.py FUNCIONAR.
 if __name__ == '__main__':
     app.run(debug=True)
