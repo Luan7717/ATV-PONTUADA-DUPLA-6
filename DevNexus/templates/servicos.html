@@ -8,7 +8,7 @@
 
     <title>Serviços | DevNexus</title>
 
-    <link rel="stylesheet" href="../static/servicos.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='servicos.css') }}">
 </head>
 
 <body class="body-servicos">
@@ -24,13 +24,13 @@
             <div class="menu">
                 <a href="/">Inicio</a>
                 <a href="/sobre">Sobre</a>
-                <a href="/servicos">Serviços</a>
+                <a href="/servicos" class="ativo">Serviços</a>
                 <a href="/portfolio">Portfólio</a>
                 <a href="/equipe">Equipe</a>
                 <a href="/contato">Contato</a>
             </div>
 
-            <a href="/servicos#contato" class="botao-menu">
+            <a href="/servicos" class="botao-menu">
                 Solicitar Orçamento →
             </a>
 

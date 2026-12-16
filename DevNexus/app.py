@@ -26,8 +26,8 @@ def servicos():
 def contato():
     return render_template('contato.html', anoAtual=2026)
 
-@app.route('/porfolio')
-def portifolio():
+@app.route('/portfolio')
+def portfolio():
     return render_template('portfolio.html', anoAtual=2026)
 
 @app.route('/equipe')

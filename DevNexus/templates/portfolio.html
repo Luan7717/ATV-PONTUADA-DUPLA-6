@@ -1,322 +1,435 @@
 
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DevNexus | Portfólio</title>
-  <link rel="stylesheet" href="../static/portfolio.css">
-  <body class="pagina-portfolio">
-    
-  </body>
-  <style>
-    :root {
-      --bg-dark: #02091c;
-      --bg-card: #081b47;
-      --blue-primary: #1e90ff;
-      --blue-light: #4da6ff;
-      --text-white: #ffffff;
-      --text-muted: #b8c9eb;
-      --border-glow: rgba(30, 144, 255, 0.28);
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    <title>Portfólio | DevNexus</title>
 
-    body {
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-dark);
-      color: var(--text-white);
-      line-height: 1.6;
-    }
-
-    /* Barra de Navegação Centralizada */
-    .dn-nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(2, 9, 28, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-glow);
-      padding: 16px 24px;
-    }
-
-    .dn-nav-inner {
-      max-width: 1160px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 28px;
-    }
-
-    .dn-brand-mini {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.4rem;
-      font-weight: 800;
-      text-decoration: none;
-      color: var(--text-white);
-    }
-
-    .dn-brand-mini .code {
-      color: var(--blue-primary);
-    }
-
-    .dn-brand-mini .sep {
-      width: 1px;
-      height: 20px;
-      background: rgba(255, 255, 255, 0.5);
-    }
-
-    .dn-brand-mini span.accent {
-      color: var(--blue-primary);
-    }
-
-    .dn-nav-links {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 22px;
-      list-style: none;
-    }
-
-    .dn-nav-links a {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    .dn-nav-links a:hover,
-    .dn-nav-links a.active {
-      color: var(--blue-light);
-    }
-
-    /* Container Padrão */
-    .dn-wrapper {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 64px 24px;
-    }
-
-    /* Cabeçalho da Seção e Texto Introdutório */
-    .dn-section-header {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-
-    .dn-section-tag {
-      display: inline-block;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--blue-light);
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .dn-section-header h1 {
-      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-
-    .dn-section-header h1 span {
-      color: var(--blue-primary);
-    }
-
-    .dn-section-desc {
-      max-width: 720px;
-      margin: 0 auto;
-      color: var(--text-muted);
-      font-size: 1.05rem;
-    }
-
-    /* Grid de Projetos Entregues (Portfólio) */
-    .dn-projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-    }
-
-    .dn-project-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-glow);
-      border-radius: 14px;
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.25s, border-color 0.25s;
-    }
-
-    .dn-project-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--blue-primary);
-    }
-
-    .dn-client-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .dn-client-name {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-    }
-
-    .dn-senai-pill {
-      background: #ffffff;
-      color: #031133;
-      padding: 2px 10px;
-      font-weight: 900;
-      font-style: italic;
-      border-radius: 3px;
-      letter-spacing: 0.06em;
-    }
-
-    .dn-project-card h2 {
-      font-size: 1.15rem;
-      margin-bottom: 10px;
-      color: #ffffff;
-    }
-
-    .dn-project-card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 20px;
-    }
-
-    .dn-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .dn-tag {
-      background: rgba(30, 144, 255, 0.15);
-      color: var(--blue-light);
-      border: 1px solid rgba(30, 144, 255, 0.3);
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-  </style>
+    <link rel="stylesheet" href="{{ url_for('static', filename='portfolio.css') }}">
 </head>
-<body>
 
-  <!-- Barra de Navegação Centralizada -->
-  <nav class="dn-nav">
-    <div class="dn-nav-inner">
-      <a href="index.html" class="dn-brand-mini">
-        <span class="code">&lt;/&gt;</span>
-        <span class="sep"></span>
-        <span>Dev<span class="accent">Nexus</span></span>
-      </a>
-      <ul class="dn-nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="servicos.html">Serviços</a></li>
-        <li><a href="portfolio.html" class="active">Portfólio</a></li>
-        <li><a href="equipe.html">Equipe</a></li>
-        <li><a href="contato.html">Contato</a></li>
-      </ul>
-    </div>
-  </nav>
+<body class="body-portfolio">
 
-  <!-- Portfólio / Vitrine de Projetos Entregues -->
-  <section id="portfolio" class="dn-wrapper">
-    <div class="dn-section-header">
-      <span class="dn-section-tag">Portfólio &amp; Cases</span>
-      <h1>Projetos <span>Entregues</span></h1>
-      <p class="dn-section-desc">
-        Conheça algumas das soluções desenvolvidas pela <strong>DevNexus</strong> em arquitetura em nuvem, engenharia de software e integração de sistemas para grandes instituições e líderes globais de tecnologia.
-      </p>
-    </div>
+    <!-- CABEÇALHO -->
+    <header>
+        <nav class="navbar">
 
-    <div class="dn-projects-grid">
-      <!-- Card 1: Google Cloud -->
-      <article class="dn-project-card">
-        <div>
-          <div class="dn-client-header">
-            <svg width="24" height="16" viewBox="0 0 24 16" fill="#ffffff">
-              <path d="M6.5 15h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 4.5 4 4 0 0 0 6.5 15z"/>
-            </svg>
-            <span class="dn-client-name">Google Cloud</span>
-          </div>
-          <h2>Arquitetura Escalável &amp; Soluções em Nuvem</h2>
-          <p>
-            Implementação de infraestrutura cloud-native, pipelines de automação e integração de serviços de alta disponibilidade com foco em performance e segurança.
-          </p>
-        </div>
-        <div class="dn-tags">
-          <span class="dn-tag">Cloud Computing</span>
-          <span class="dn-tag">DevOps</span>
-          <span class="dn-tag">Integrações</span>
-        </div>
-      </article>
+            <a href="/" class="logo">
+                &lt;/&gt; Dev<span>Nexus</span>
+            </a>
 
-      <!-- Card 2: SENAI -->
-      <article class="dn-project-card">
-        <div>
-          <div class="dn-client-header">
-            <span class="dn-client-name dn-senai-pill">SENAI</span>
-          </div>
-          <h2>Plataforma Digital &amp; Automação de Processos</h2>
-          <p>
-            Desenvolvimento de aplicação web e fluxos integrados para otimização operacional, gestão de dados e modernização da experiência digital.
-          </p>
-        </div>
-        <div class="dn-tags">
-          <span class="dn-tag">Desenvolvimento Web</span>
-          <span class="dn-tag">Automação</span>
-          <span class="dn-tag">Sistemas</span>
-        </div>
-      </article>
+            <div class="menu">
+                <a href="/">Início</a>
+                <a href="/sobre">Sobre</a>
+                <a href="/servicos">Serviços</a>
+                <a href="/portfolio" class="ativo">Portfólio</a>
+                <a href="/equipe">Equipe</a>
+                <a href="/contato">Contato</a>
+            </div>
 
-      <!-- Card 3: Microsoft -->
-      <article class="dn-project-card">
-        <div>
-          <div class="dn-client-header">
-            <svg width="18" height="18" viewBox="0 0 16 16" fill="#ffffff">
-              <rect x="0" y="0" width="7" height="7"/>
-              <rect x="9" y="0" width="7" height="7"/>
-              <rect x="0" y="9" width="7" height="7"/>
-              <rect x="9" y="9" width="7" height="7"/>
-            </svg>
-            <span class="dn-client-name">Microsoft</span>
-          </div>
-          <h2>Ecossistema Corporativo &amp; Integração em Nuvem</h2>
-          <p>
-            Consultoria técnica e desenvolvimento de soluções integradas ao ambiente corporativo, conectando APIs, serviços em nuvem e fluxos inteligentes.
-          </p>
+            <a href="/contato" class="botao-menu">
+                Solicitar Orçamento →
+            </a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="portfolio-banner">
+
+            <div class="portfolio-texto">
+
+                <span class="etiqueta">● Nosso Portfólio</span>
+
+                <h1>
+                    Projetos que<br>
+                    transformam ideias<br>
+                    em <span>resultados.</span>
+                </h1>
+
+                <p>
+                    Conheça alguns dos projetos e soluções digitais
+                    desenvolvidos pela DevNexus. Tecnologia,
+                    criatividade e inovação em cada detalhe.
+                </p>
+
+                <div class="portfolio-botoes">
+
+                    <a href="#projetos" class="botao-azul">
+                        Explorar Projetos →
+                    </a>
+
+                    <a href="/contato" class="botao-secundario">
+                        Iniciar um Projeto
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="portfolio-visual">
+
+                <div class="monitor">
+
+                    <div class="monitor-topo">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="monitor-conteudo">
+
+                        <div class="codigo-lateral">
+                            <span>01</span>
+                            <span>02</span>
+                            <span>03</span>
+                            <span>04</span>
+                            <span>05</span>
+                            <span>06</span>
+                            <span>07</span>
+                        </div>
+
+                        <div class="codigo">
+                            <p><span>const</span> projeto = {</p>
+                            <p class="recuo">nome: <b>"DevNexus"</b>,</p>
+                            <p class="recuo">inovacao: <b>true</b>,</p>
+                            <p class="recuo">tecnologia: <b>"Software"</b>,</p>
+                            <p class="recuo">qualidade: <b>"Premium"</b></p>
+                            <p>};</p>
+                            <br>
+                            <p><span>function</span> criarFuturo() {</p>
+                            <p class="recuo">return <b>"Inovação!"</b>;</p>
+                            <p>}</p>
+                        </div>
+
+                    </div>
+
+                    <div class="monitor-logo">
+                        &lt;/&gt;
+                    </div>
+
+                </div>
+
+                <div class="monitor-base"></div>
+
+                <div class="brilho-monitor"></div>
+
+            </div>
+
+        </section>
+
+        <!-- INDICADORES -->
+        <section class="portfolio-indicadores">
+
+            <div class="indicador">
+                <h2>Projetos</h2>
+                <p>Desenvolvimento de soluções digitais</p>
+            </div>
+
+            <div class="indicador">
+                <h2>Qualidade</h2>
+                <p>Compromisso com cada entrega</p>
+            </div>
+
+            <div class="indicador">
+                <h2>Inovação</h2>
+                <p>Tecnologia para novos desafios</p>
+            </div>
+
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="projetos" id="projetos">
+
+            <div class="titulo-projetos">
+
+                <span class="etiqueta">● Nossos Trabalhos</span>
+
+                <h2>
+                    Projetos em <span>Destaque</span>
+                </h2>
+
+                <p>
+                    Soluções desenvolvidas para diferentes necessidades
+                    e desafios tecnológicos.
+                </p>
+
+            </div>
+
+            <div class="projetos-grid">
+
+                <!-- PROJETO 01 -->
+                <article class="projeto-card">
+
+                    <div class="projeto-imagem projeto-web">
+
+                        <div class="janela-browser">
+
+                            <div class="browser-topo">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="web-demo">
+                                <div class="web-menu"></div>
+                                <div class="web-titulo"></div>
+                                <div class="web-subtitulo"></div>
+                                <div class="web-botao"></div>
+
+                                <div class="web-cards">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <span class="projeto-numero">01</span>
+
+                    </div>
+
+                    <div class="projeto-info">
+
+                        <span class="projeto-categoria">DESENVOLVIMENTO WEB</span>
+
+                        <h3>Plataformas Web</h3>
+
+                        <p>
+                            Criação de sites modernos, responsivos
+                            e personalizados para diferentes negócios.
+                        </p>
+
+                        <div class="tecnologias">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="/contato" class="projeto-link">
+                            Desenvolver um projeto →
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJETO 02 -->
+                <article class="projeto-card">
+
+                    <div class="projeto-imagem projeto-sistema">
+
+                        <div class="dashboard-demo">
+
+                            <div class="dashboard-lateral">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="dashboard-principal">
+
+                                <div class="dashboard-titulo"></div>
+
+                                <div class="dashboard-numeros">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="dashboard-grafico">
+                                    <i></i>
+                                    <i></i>
+                                    <i></i>
+                                    <i></i>
+                                    <i></i>
+                                    <i></i>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <span class="projeto-numero">02</span>
+
+                    </div>
+
+                    <div class="projeto-info">
+
+                        <span class="projeto-categoria">SISTEMAS PERSONALIZADOS</span>
+
+                        <h3>Sistemas Inteligentes</h3>
+
+                        <p>
+                            Sistemas desenvolvidos para automatizar
+                            processos e facilitar a gestão empresarial.
+                        </p>
+
+                        <div class="tecnologias">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQL</span>
+                        </div>
+
+                        <a href="/contato" class="projeto-link">
+                            Desenvolver um projeto →
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJETO 03 -->
+                <article class="projeto-card">
+
+                    <div class="projeto-imagem projeto-mobile">
+
+                        <div class="celular">
+
+                            <div class="celular-camera"></div>
+
+                            <div class="celular-conteudo">
+                                <div class="mobile-logo">&lt;/&gt;</div>
+                                <div class="mobile-titulo"></div>
+                                <div class="mobile-linha"></div>
+                                <div class="mobile-linha curta"></div>
+                                <div class="mobile-botao"></div>
+                                <div class="mobile-blocos">
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <span class="projeto-numero">03</span>
+
+                    </div>
+
+                    <div class="projeto-info">
+
+                        <span class="projeto-categoria">APLICAÇÕES</span>
+
+                        <h3>Aplicações Digitais</h3>
+
+                        <p>
+                            Experiências digitais modernas, intuitivas
+                            e adaptadas para diferentes dispositivos.
+                        </p>
+
+                        <div class="tecnologias">
+                            <span>JavaScript</span>
+                            <span>Python</span>
+                            <span>API</span>
+                        </div>
+
+                        <a href="/contato" class="projeto-link">
+                            Desenvolver um projeto →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- TECNOLOGIAS -->
+        <section class="tecnologias-secao">
+
+            <div class="titulo-projetos">
+
+                <span class="etiqueta">● Nossa Tecnologia</span>
+
+                <h2>
+                    Ferramentas que impulsionam a <span>inovação.</span>
+                </h2>
+
+                <p>
+                    Utilizamos tecnologias modernas para desenvolver
+                    soluções eficientes e escaláveis.
+                </p>
+
+            </div>
+
+            <div class="tecnologias-grid">
+
+                <div class="tecnologia-item">
+                    <strong>HTML5</strong>
+                    <span>Estrutura Web</span>
+                </div>
+
+                <div class="tecnologia-item">
+                    <strong>CSS3</strong>
+                    <span>Design e Estilo</span>
+                </div>
+
+                <div class="tecnologia-item">
+                    <strong>JS</strong>
+                    <span>Interatividade</span>
+                </div>
+
+                <div class="tecnologia-item">
+                    <strong>PY</strong>
+                    <span>Python</span>
+                </div>
+
+                <div class="tecnologia-item">
+                    <strong>SQL</strong>
+                    <span>Banco de Dados</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAMADA FINAL -->
+        <section class="portfolio-final">
+
+            <div>
+                <h2>
+                    Seu próximo projeto pode ser o nosso <span>destaque.</span>
+                </h2>
+
+                <p>
+                    Vamos transformar sua ideia em uma solução digital.
+                </p>
+            </div>
+
+            <a href="/contato" class="botao-azul">
+                Solicitar Orçamento →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <a href="/" class="logo">
+            &lt;/&gt; Dev<span>Nexus</span>
+        </a>
+
+        <p>
+            © {{ anoAtual }} DevNexus. Todos os direitos reservados.
+        </p>
+
+        <div class="redes">
+            <a href="https://www.instagram.com/" target="_blank">◎</a>
+            <a href="https://www.linkedin.com/" target="_blank">in</a>
+            <a href="https://www.youtube.com/" target="_blank">▶</a>
         </div>
-        <div class="dn-tags">
-          <span class="dn-tag">Consultoria TI</span>
-          <span class="dn-tag">Cloud &amp; APIs</span>
-          <span class="dn-tag">Enterprise</span>
-        </div>
-      </article>
-    </div>
-  </section>
+
+    </footer>
 
 </body>
 </html>
-    
-</body>
-</html>
-</body>
