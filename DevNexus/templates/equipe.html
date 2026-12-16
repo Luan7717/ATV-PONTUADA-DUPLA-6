@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../static/equipe.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevNexus | Nossa Equipe</title>
+  <style>
+    :root {
+      --bg-dark: #02091c;
+      --bg-card: #081b47;
+      --blue-primary: #1e90ff;
+      --blue-light: #4da6ff;
+      --text-white: #ffffff;
+      --text-muted: #b8c9eb;
+      --border-glow: rgba(30, 144, 255, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-white);
+      line-height: 1.6;
+    }
+
+    /* Barra de Navegação Centralizada */
+    .dn-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(2, 9, 28, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-glow);
+      padding: 16px 24px;
+    }
+
+    .dn-nav-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+
+    .dn-brand-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+      font-weight: 800;
+      text-decoration: none;
+      color: var(--text-white);
+    }
+
+    .dn-brand-mini .code {
+      color: var(--blue-primary);
+    }
+
+    .dn-brand-mini .sep {
+      width: 1px;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.5);
+    }
+
+    .dn-brand-mini span.accent {
+      color: var(--blue-primary);
+    }
+
+    .dn-nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .dn-nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .dn-nav-links a:hover,
+    .dn-nav-links a.active {
+      color: var(--blue-light);
+    }
+
+    /* Container Padrão */
+    .dn-wrapper {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    /* Cabeçalho da Seção */
+    .dn-section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .dn-section-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--blue-light);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .dn-section-header h1 {
+      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .dn-section-header h1 span {
+      color: var(--blue-primary);
+    }
+
+    .dn-section-desc {
+      max-width: 720px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* Banner da Equipe */
+    .dn-banner-frame {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-glow);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      margin-bottom: 48px;
+    }
+
+    .dn-banner-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Cards dos Integrantes */
+    .dn-team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .dn-member-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glow);
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+
+    .dn-member-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--blue-primary);
+    }
+
+    .dn-member-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dn-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(30, 144, 255, 0.18);
+      border: 1px solid var(--blue-primary);
+      color: var(--blue-light);
+      font-weight: 800;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .dn-member-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .dn-member-role {
+      font-size: 0.85rem;
+      color: var(--blue-light);
+      font-weight: 600;
+    }
+
+    .dn-member-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .dn-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .dn-tag {
+      background: rgba(30, 144, 255, 0.15);
+      color: var(--blue-light);
+      border: 1px solid rgba(30, 144, 255, 0.3);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Rodapé */
+    .dn-footer {
+      text-align: center;
+      padding: 44px 24px;
+      border-top: 1px solid var(--border-glow);
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .dn-pillars {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .dn-pillars span.dot {
+      color: var(--blue-primary);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra de Navegação Centralizada -->
+  <nav class="dn-nav">
+    <div class="dn-nav-inner">
+      <a href="index.html" class="dn-brand-mini">
+        <span class="code">&lt;/&gt;</span>
+        <span class="sep"></span>
+        <span>Dev<span class="accent">Nexus</span></span>
+      </a>
+      <ul class="dn-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="equipe.html" class="active">Equipe</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Seção Nossa Equipe -->
+  <section id="equipe" class="dn-wrapper">
+    <div class="dn-section-header">
+      <span class="dn-section-tag">Nossa Equipe</span>
+      <h1>Especialistas em <span>Tecnologia e Inovação</span></h1>
+      <p class="dn-section-desc">
+        Desenvolvendo ideias e conectando pessoas. Conheça os especialistas da <strong>DevNexus</strong> responsáveis por arquitetar e entregar soluções digitais de alta performance.
+      </p>
+    </div>
+
+    <!-- Banner 1920x1080 -->
+    <div class="dn-banner-frame">
+      <img 
+        src="equipe-devnexus.jpg" 
+        alt="DevNexus - Nossa Equipe: Matheus Silva e Luander Bispo" 
+      />
+    </div>
+
+    <!-- Perfis dos Integrantes -->
+    <div class="dn-team-grid">
+      <article class="dn-member-card">
+        <div>
+          <div class="dn-member-header">
+            <div class="dn-avatar">MS</div>
+            <div>
+              <h2 class="dn-member-name">Matheus Silva</h2>
+              <div class="dn-member-role">Especialista em Tecnologia &amp; Inovação</div>
+            </div>
+          </div>
+          <p>
+            Atuação focada em engenharia de software, arquitetura escalável em nuvem e implementação de pipelines de automação para sistemas corporativos.
+          </p>
+        </div>
+        <div class="dn-tags">
+          <span class="dn-tag">Engenharia de Software</span>
+          <span class="dn-tag">Arquitetura Cloud</span>
+          <span class="dn-tag">DevOps</span>
+        </div>
+      </article>
+
+      <article class="dn-member-card">
+        <div>
+          <div class="dn-member-header">
+            <div class="dn-avatar">LB</div>
+            <div>
+              <h2 class="dn-member-name">Luander Bispo</h2>
+              <div class="dn-member-role">Especialista em Tecnologia &amp; Inovação</div>
+            </div>
+          </div>
+          <p>
+            Foco no desenvolvimento de aplicações web e mobile, integração de APIs inteligentes e consultoria técnica orientada a resultados.
+          </p>
+        </div>
+        <div class="dn-tags">
+          <span class="dn-tag">Mobile</span>
+          <span class="dn-tag">Automação</span>
+          <span class="dn-tag">Consultoria</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="dn-footer">
+    <div class="dn-pillars">
+      <span>Inovação</span>
+      <span class="dot">•</span>
+      <span>Qualidade</span>
+      <span class="dot">•</span>
+      <span>Resultados</span>
+    </div>
+    <p>&copy; 2026 DevNexus. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
+</body>
+</html>

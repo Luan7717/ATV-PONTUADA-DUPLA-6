@@ -1,0 +1,51 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.dn-hero-equipe {
+  background: url()
+    linear-gradient(rgba(2, 9, 28, 0.78), rgba(2, 9, 28, 0.92)),
+    url("equipe-devnexus.jpg") center / cover no-repeat;
+  border-bottom: 1px solid var(--border-glow);
+  padding: 80px 24px;
+  text-align: center;
+}
