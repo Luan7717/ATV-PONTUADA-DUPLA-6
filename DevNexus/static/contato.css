@@ -1,0 +1,704 @@
+
+/* ==========================================
+   DEVNEXUS - PÁGINA CONTATO
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --azul: #087bff;
+    --azul-claro: #00a6ff;
+    --texto: #aab8cc;
+}
+
+.body-contato {
+    background: #010713;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+    position: relative;
+    isolation: isolate;
+}
+
+/* ==========================================
+   EFEITOS CYBER
+========================================== */
+
+.body-contato::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.9;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Cg fill='none' stroke='%230078ff' stroke-width='2'%3E%3Cpath d='M0 75 H95 L155 15 H210'/%3E%3Cpath d='M0 105 H65 L125 45 H180 L220 5'/%3E%3Cpath d='M0 155 H80 L130 105 H180'/%3E%3Cpath d='M0 275 H55 L105 325 H140'/%3E%3Cpath d='M0 305 H35 L95 365 H140 L165 390'/%3E%3Cpath d='M0 505 H45 L85 545 H140'/%3E%3Cpath d='M0 850 H65 L120 905 H180'/%3E%3Cpath d='M0 880 H35 L105 950 H155'/%3E%3Cpath d='M1920 90 H1820 L1770 140 H1720'/%3E%3Cpath d='M1920 230 H1860 L1800 290 H1750'/%3E%3Cpath d='M1920 350 H1850 L1800 400 H1750'/%3E%3Cpath d='M1920 790 H1850 L1800 840 H1740'/%3E%3Cpath d='M1920 825 H1870 L1805 890 H1750'/%3E%3C/g%3E%3Cg fill='%2300a6ff'%3E%3Ccircle cx='140' cy='390' r='4'/%3E%3Ccircle cx='145' cy='545' r='4'/%3E%3Ccircle cx='180' cy='905' r='4'/%3E%3Ccircle cx='1750' cy='290' r='4'/%3E%3Ccircle cx='1750' cy='450' r='4'/%3E%3Ccircle cx='1740' cy='840' r='4'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.body-contato::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background:
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        right top / 150px 170px no-repeat,
+
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        right 48% / 210px 210px no-repeat,
+
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        left bottom / 190px 150px no-repeat,
+
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        right bottom / 180px 130px no-repeat;
+
+    opacity: 0.8;
+}
+
+.body-contato > header,
+.body-contato > main,
+.body-contato > footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* ==========================================
+   CABEÇALHO
+========================================== */
+
+header {
+    background: rgba(2, 11, 25, 0.97);
+    border-bottom: 1px solid #142b49;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1450px;
+    margin: auto;
+    padding: 12px 35px;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--azul);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu .ativo {
+    color: var(--azul-claro);
+    border-bottom: 2px solid var(--azul);
+}
+
+.botao-menu {
+    background: var(--azul);
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 0 12px #087bff55;
+    transition: 0.3s;
+}
+
+.botao-menu:hover {
+    background: #0056c9;
+    box-shadow: 0 0 20px #087bff99;
+}
+
+/* ==========================================
+   BANNER
+========================================== */
+
+.contato-banner {
+    max-width: 1450px;
+    min-height: 350px;
+    margin: auto;
+    padding: 45px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background:
+        radial-gradient(ellipse at 80% 50%, #0750a344, transparent 55%);
+}
+
+.contato-banner-texto {
+    width: 50%;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--azul-claro);
+    background: #071b36;
+    border: 1px solid #174477;
+    border-radius: 25px;
+    padding: 7px 13px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.contato-banner h1 {
+    font-size: 47px;
+    line-height: 1.1;
+    margin-bottom: 17px;
+}
+
+.contato-banner h1 span,
+.titulo-contato h2 span,
+.formulario-texto h2 span,
+.contato-final h2 span {
+    color: var(--azul-claro);
+}
+
+.contato-banner-texto p {
+    color: var(--texto);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 480px;
+    margin-bottom: 22px;
+}
+
+.botao-azul {
+    display: inline-block;
+    background: var(--azul);
+    color: white;
+    padding: 12px 21px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 0 12px #087bff55;
+    transition: 0.3s;
+}
+
+.botao-azul:hover {
+    background: #0056c9;
+    box-shadow: 0 0 22px #087bff99;
+    transform: translateY(-3px);
+}
+
+/* VISUAL CENTRAL */
+
+.contato-visual {
+    width: 50%;
+    min-height: 270px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle, #087bff33, transparent 65%);
+}
+
+.circulo-contato {
+    width: 245px;
+    height: 245px;
+    border: 2px solid var(--azul);
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle, #07346b, #020b19 75%);
+
+    box-shadow:
+        0 0 15px #087bff77,
+        0 0 40px #087bff44,
+        inset 0 0 35px #087bff33;
+}
+
+.contato-simbolo {
+    color: var(--azul-claro);
+    font-size: 75px;
+    font-weight: bold;
+    text-shadow: 0 0 20px #087bff;
+}
+
+.circulo-contato h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.circulo-contato p {
+    color: var(--texto);
+    font-size: 12px;
+}
+
+/* ==========================================
+   INFORMAÇÕES DE CONTATO
+========================================== */
+
+.informacoes {
+    padding: 55px 30px 65px;
+    border-top: 1px solid #102b4b;
+    text-align: center;
+
+    background:
+        radial-gradient(ellipse at 50% 50%, #06336b33, transparent 65%);
+}
+
+.titulo-contato h2 {
+    font-size: 36px;
+    margin: 5px 0 10px;
+}
+
+.titulo-contato p {
+    color: var(--texto);
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.contato-cards {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contato-card {
+    min-height: 240px;
+    padding: 27px 20px;
+
+    background:
+        linear-gradient(145deg, #071b36, #020c1c);
+
+    border: 1px solid #174477;
+    border-radius: 15px;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 0 12px #087bff15,
+        inset 0 0 20px #087bff08;
+}
+
+.contato-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--azul-claro);
+    box-shadow: 0 0 25px #087bff44;
+}
+
+.contato-icone {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+    border: 1px solid var(--azul);
+    background: #061a35;
+
+    color: var(--azul-claro);
+    font-size: 29px;
+    font-weight: bold;
+
+    text-shadow: 0 0 12px #087bff;
+    box-shadow: 0 0 15px #087bff33;
+}
+
+.contato-card h3 {
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.contato-card p {
+    color: var(--texto);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.contato-card > a {
+    color: var(--azul-claro);
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contato-card > a:hover {
+    color: white;
+    text-shadow: 0 0 10px var(--azul);
+}
+
+.links-redes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.links-redes a {
+    color: var(--azul-claro);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.links-redes a:hover {
+    color: white;
+    text-shadow: 0 0 10px var(--azul);
+}
+
+/* ==========================================
+   FORMULÁRIO
+========================================== */
+
+.formulario-secao {
+    max-width: 1250px;
+    margin: auto;
+    padding: 75px 35px;
+
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.formulario-texto {
+    width: 45%;
+}
+
+.formulario-texto h2 {
+    font-size: 39px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.formulario-texto > p {
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.destaque-contato {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-top: 28px;
+    padding: 16px;
+
+    border-left: 3px solid var(--azul);
+    background: #06172e;
+}
+
+.destaque-contato span {
+    color: var(--azul-claro);
+    font-size: 25px;
+}
+
+.destaque-contato p {
+    color: var(--texto);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.formulario-caixa {
+    width: 55%;
+    padding: 30px;
+
+    background:
+        linear-gradient(145deg, #071b36, #020c1c);
+
+    border: 1px solid #174477;
+    border-radius: 16px;
+
+    box-shadow:
+        0 0 20px #087bff22,
+        inset 0 0 25px #087bff08;
+}
+
+.formulario-caixa form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-caixa label {
+    color: #dceaff;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.formulario-caixa input,
+.formulario-caixa textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 20px;
+
+    background: #010b1b;
+    color: white;
+
+    border: 1px solid #174477;
+    border-radius: 8px;
+
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.formulario-caixa input::placeholder,
+.formulario-caixa textarea::placeholder {
+    color: #63758e;
+}
+
+.formulario-caixa input:focus,
+.formulario-caixa textarea:focus {
+    border-color: var(--azul-claro);
+    box-shadow: 0 0 12px #087bff44;
+}
+
+.formulario-caixa textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.formulario-caixa button {
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+
+    color: white;
+    background: var(--azul);
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    box-shadow: 0 0 15px #087bff44;
+
+    transition: 0.3s;
+}
+
+.formulario-caixa button:hover {
+    background: #0056c9;
+    box-shadow: 0 0 25px #087bff99;
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   CHAMADA FINAL
+========================================== */
+
+.contato-final {
+    max-width: 1450px;
+    margin: 20px auto;
+    padding: 25px 35px;
+    min-height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    border: 1px solid #087bff;
+    border-radius: 15px;
+
+    background:
+        linear-gradient(110deg, #06418d, #03142e 55%, #06418d);
+
+    box-shadow: 0 0 18px #087bff33;
+}
+
+.contato-final h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.contato-final p {
+    color: var(--texto);
+    font-size: 13px;
+}
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+footer {
+    margin-top: 15px;
+    padding: 15px 8%;
+    min-height: 65px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    border-top: 1px solid #15345a;
+    background: #010711;
+}
+
+footer .logo {
+    font-size: 23px;
+}
+
+footer p {
+    color: var(--texto);
+    font-size: 11px;
+}
+
+.redes {
+    display: flex;
+    gap: 20px;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.redes a:hover {
+    color: var(--azul-claro);
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 18px;
+    }
+
+    .contato-banner h1 {
+        font-size: 38px;
+    }
+
+    .formulario-secao {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .botao-menu {
+        display: none;
+    }
+
+    .contato-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .contato-banner-texto,
+    .contato-visual {
+        width: 100%;
+    }
+
+    .contato-banner h1 {
+        font-size: 36px;
+    }
+
+    .contato-banner-texto p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contato-visual {
+        min-height: 240px;
+    }
+
+    .contato-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-secao {
+        flex-direction: column;
+        padding: 45px 20px;
+    }
+
+    .formulario-texto,
+    .formulario-caixa {
+        width: 100%;
+    }
+
+    .contato-final {
+        margin: 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .body-contato::before,
+    .body-contato::after {
+        opacity: 0.3;
+    }
+}

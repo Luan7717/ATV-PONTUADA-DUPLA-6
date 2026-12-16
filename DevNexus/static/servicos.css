@@ -1,0 +1,640 @@
+
+/* ==========================================
+   DEVNEXUS - PÁGINA SERVIÇOS
+========================================== */
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --azul: #087bff;
+    --azul-claro: #00a6ff;
+    --texto: #aab8cc;
+}
+
+.body-servicos {
+    background: #010713;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+    position: relative;
+    isolation: isolate;
+}
+
+/* ==========================================
+   EFEITOS CYBER
+========================================== */
+
+.body-servicos::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.9;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%230078ff' stroke-width='2'%3E%3Cpath d='M0 75 H95 L155 15 H210'/%3E%3Cpath d='M0 105 H65 L125 45 H180 L220 5'/%3E%3Cpath d='M0 155 H80 L130 105 H180'/%3E%3Cpath d='M0 275 H55 L105 325 H140'/%3E%3Cpath d='M0 305 H35 L95 365 H140 L165 390'/%3E%3Cpath d='M0 505 H45 L85 545 H140'/%3E%3Cpath d='M0 850 H65 L120 905 H180'/%3E%3Cpath d='M0 880 H35 L105 950 H155'/%3E%3Cpath d='M1920 90 H1820 L1770 140 H1720'/%3E%3Cpath d='M1920 230 H1860 L1800 290 H1750'/%3E%3Cpath d='M1920 350 H1850 L1800 400 H1750'/%3E%3Cpath d='M1920 790 H1850 L1800 840 H1740'/%3E%3Cpath d='M1920 825 H1870 L1805 890 H1750'/%3E%3C/g%3E%3Cg fill='%2300a6ff'%3E%3Ccircle cx='140' cy='390' r='4'/%3E%3Ccircle cx='145' cy='545' r='4'/%3E%3Ccircle cx='180' cy='905' r='4'/%3E%3Ccircle cx='1750' cy='290' r='4'/%3E%3Ccircle cx='1750' cy='450' r='4'/%3E%3Ccircle cx='1740' cy='840' r='4'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.body-servicos::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background:
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        right top / 150px 170px no-repeat,
+
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        right 48% / 210px 210px no-repeat,
+
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        left bottom / 190px 150px no-repeat,
+
+        linear-gradient(130deg, transparent 42%, #073d8c 43% 57%, #087bff 58% 70%, #03439e 71% 82%, transparent 83%)
+        right bottom / 180px 130px no-repeat;
+
+    opacity: 0.8;
+}
+
+/* CONTEÚDO NA FRENTE DOS EFEITOS */
+.body-servicos > header,
+.body-servicos > main,
+.body-servicos > footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* ==========================================
+   CABEÇALHO
+========================================== */
+
+header {
+    background: rgba(2, 11, 25, 0.97);
+    border-bottom: 1px solid #142b49;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1450px;
+    margin: auto;
+    padding: 12px 35px;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--azul);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu .ativo {
+    color: var(--azul-claro);
+    border-bottom: 2px solid var(--azul);
+}
+
+.botao-menu {
+    background: var(--azul);
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 0 12px #087bff55;
+    transition: 0.3s;
+}
+
+.botao-menu:hover {
+    background: #0056c9;
+    box-shadow: 0 0 20px #087bff99;
+}
+
+/* ==========================================
+   BANNER
+========================================== */
+
+.servicos-banner {
+    max-width: 1450px;
+    min-height: 355px;
+    margin: auto;
+    padding: 40px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background:
+        radial-gradient(ellipse at 80% 50%, #0750a344, transparent 55%);
+}
+
+.servicos-banner-texto {
+    width: 48%;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--azul-claro);
+    background: #071b36;
+    border: 1px solid #174477;
+    border-radius: 25px;
+    padding: 7px 13px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.servicos-banner h1 {
+    font-size: 46px;
+    line-height: 1.06;
+    margin-bottom: 15px;
+}
+
+.servicos-banner h1 span,
+.introducao-servicos h2 span,
+.titulo-processo h2 span,
+.contato-servicos h2 span {
+    color: var(--azul-claro);
+}
+
+.servicos-banner-texto p {
+    max-width: 490px;
+    color: var(--texto);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.botoes {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.botao-azul {
+    display: inline-block;
+    background: var(--azul);
+    color: white;
+    padding: 12px 21px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 0 12px #087bff55;
+    transition: 0.3s;
+}
+
+.botao-azul:hover {
+    background: #0056c9;
+    box-shadow: 0 0 22px #087bff99;
+    transform: translateY(-3px);
+}
+
+.botao-secundario {
+    display: inline-block;
+    color: white;
+    border: 1px solid #174477;
+    padding: 11px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.botao-secundario:hover {
+    border-color: var(--azul);
+    background: #071b36;
+}
+
+.servicos-banner-imagem {
+    width: 52%;
+}
+
+.servicos-banner-imagem img {
+    width: 100%;
+    height: 290px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 20px #087bff66);
+}
+
+/* ==========================================
+   INTRODUÇÃO DOS SERVIÇOS
+========================================== */
+
+.introducao-servicos {
+    text-align: center;
+    padding: 30px 20px 20px;
+    border-top: 1px solid #102b4b;
+
+    background:
+        radial-gradient(ellipse at 50% 50%, #06336b33, transparent 65%);
+}
+
+.introducao-servicos h2 {
+    font-size: 36px;
+    margin: 5px 0 10px;
+}
+
+.introducao-servicos p {
+    color: var(--texto);
+    font-size: 14px;
+}
+
+/* ==========================================
+   CARTÕES DOS SERVIÇOS
+========================================== */
+
+.lista-servicos {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 30px 55px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.servico-item {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 225px;
+    padding: 25px 22px;
+
+    background:
+        linear-gradient(145deg, #071b36, #020c1c);
+
+    border: 1px solid #174477;
+    border-radius: 14px;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 0 12px #087bff15,
+        inset 0 0 20px #087bff08;
+}
+
+.servico-item:hover {
+    transform: translateY(-6px);
+    border-color: var(--azul-claro);
+
+    box-shadow:
+        0 0 12px #087bff66,
+        0 0 28px #087bff33,
+        inset 0 0 20px #087bff15;
+}
+
+.servico-icone {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 18px;
+
+    color: var(--azul-claro);
+    background: #061a35;
+    border: 1px solid #087bff;
+
+    border-radius: 13px;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    text-shadow: 0 0 12px #087bff;
+
+    box-shadow:
+        0 0 12px #087bff33,
+        inset 0 0 12px #087bff22;
+}
+
+.servico-item h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.servico-item p {
+    color: var(--texto);
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 310px;
+}
+
+.servico-numero {
+    position: absolute;
+    right: 17px;
+    bottom: 8px;
+
+    color: #087bff;
+    opacity: 0.18;
+
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   PROCESSO DE DESENVOLVIMENTO
+========================================== */
+
+.processo {
+    padding: 60px 35px 70px;
+
+    text-align: center;
+
+    border-top: 1px solid #102b4b;
+    border-bottom: 1px solid #102b4b;
+
+    background:
+        radial-gradient(ellipse at 50% 50%, #06336b33, transparent 65%);
+}
+
+.titulo-processo h2 {
+    font-size: 36px;
+    margin: 5px 0 10px;
+}
+
+.titulo-processo p {
+    color: var(--texto);
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.processo-cards {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.processo-item {
+    padding: 25px 18px;
+    min-height: 180px;
+
+    background: #06172e;
+    border: 1px solid #174477;
+    border-radius: 13px;
+
+    transition: 0.3s;
+}
+
+.processo-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--azul-claro);
+    box-shadow: 0 0 20px #087bff33;
+}
+
+.processo-numero {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--azul-claro);
+    font-size: 17px;
+    font-weight: bold;
+
+    border: 1px solid var(--azul);
+    border-radius: 50%;
+
+    background: #071b36;
+    box-shadow: 0 0 15px #087bff44;
+}
+
+.processo-item h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.processo-item p {
+    color: var(--texto);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   CONTATO
+========================================== */
+
+.contato-servicos {
+    max-width: 1450px;
+    margin: 25px auto;
+    padding: 25px 35px;
+
+    min-height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    border: 1px solid #087bff;
+    border-radius: 15px;
+
+    background:
+        linear-gradient(110deg, #06418d, #03142e 55%, #06418d);
+
+    box-shadow: 0 0 18px #087bff33;
+}
+
+.contato-servicos h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.contato-servicos p {
+    color: var(--texto);
+    font-size: 13px;
+}
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+footer {
+    margin-top: 15px;
+    padding: 15px 8%;
+    min-height: 65px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    border-top: 1px solid #15345a;
+    background: #010711;
+}
+
+footer .logo {
+    font-size: 23px;
+}
+
+footer p {
+    color: var(--texto);
+    font-size: 11px;
+}
+
+.redes {
+    display: flex;
+    gap: 20px;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.redes a:hover {
+    color: var(--azul-claro);
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 18px;
+    }
+
+    .servicos-banner h1 {
+        font-size: 38px;
+    }
+
+    .lista-servicos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .processo-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .botao-menu {
+        display: none;
+    }
+
+    .servicos-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .servicos-banner-texto,
+    .servicos-banner-imagem {
+        width: 100%;
+    }
+
+    .servicos-banner h1 {
+        font-size: 36px;
+    }
+
+    .servicos-banner-texto p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .botoes {
+        justify-content: center;
+    }
+
+    .servicos-banner-imagem img {
+        height: 220px;
+    }
+
+    .lista-servicos {
+        grid-template-columns: 1fr;
+        padding: 25px 20px 40px;
+    }
+
+    .processo {
+        padding: 40px 20px;
+    }
+
+    .processo-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-servicos {
+        margin: 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .body-servicos::before,
+    .body-servicos::after {
+        opacity: 0.3;
+    }
+}
