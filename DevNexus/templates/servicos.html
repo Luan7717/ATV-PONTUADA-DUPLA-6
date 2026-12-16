@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Serviços | DevNexus</title>
+
+    <link rel="stylesheet" href="../static/servicos.css">
+</head>
+
+<body class="body-servicos">
+
+    <!-- CABEÇALHO -->
+    <header>
+        <nav class="navbar">
+
+            <a href="/" class="logo">
+                &lt;/&gt; Dev<span>Nexus</span>
+            </a>
+
+            <div class="menu">
+                <a href="/">Inicio</a>
+                <a href="/sobre">Sobre</a>
+                <a href="/servicos">Serviços</a>
+                <a href="/portfolio">Portfólio</a>
+                <a href="/equipe">Equipe</a>
+                <a href="/contato">Contato</a>
+            </div>
+
+            <a href="/servicos#contato" class="botao-menu">
+                Solicitar Orçamento →
+            </a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="servicos-banner">
+
+            <div class="servicos-banner-texto">
+
+                <span class="etiqueta">● Nossas Soluções</span>
+
+                <h1>
+                    Tecnologia para<br>
+                    transformar suas<br>
+                    <span>ideias em realidade.</span>
+                </h1>
+
+                <p>
+                    Desenvolvemos soluções digitais modernas,
+                    personalizadas e eficientes para ajudar
+                    sua empresa a crescer.
+                </p>
+
+                <div class="botoes">
+                    <a href="#nossos-servicos" class="botao-azul">
+                        Conheça nossos serviços →
+                    </a>
+
+                    <a href="/sobre" class="botao-secundario">
+                        Sobre a DevNexus
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="servicos-banner-imagem">
+
+                <img
+                    src="{{ url_for('static', filename='img/notebook.png') }}"
+                    alt="Desenvolvimento de software">
+
+            </div>
+
+        </section>
+
+        <!-- INTRODUÇÃO -->
+        <section class="introducao-servicos">
+
+            <span class="etiqueta">● O que fazemos</span>
+
+            <h2>
+                Nossos <span>Serviços</span>
+            </h2>
+
+            <p>
+                Soluções tecnológicas desenvolvidas para atender
+                às necessidades do seu negócio.
+            </p>
+
+        </section>
+
+        <!-- CARTÕES DE SERVIÇOS -->
+        <section class="lista-servicos" id="nossos-servicos">
+
+            <div class="servico-item">
+
+                <div class="servico-icone">&lt;/&gt;</div>
+
+                <h3>Desenvolvimento Web</h3>
+
+                <p>
+                    Criação de sites modernos, responsivos
+                    e personalizados para apresentar sua
+                    empresa no ambiente digital.
+                </p>
+
+                <span class="servico-numero">01</span>
+
+            </div>
+
+            <div class="servico-item">
+
+                <div class="servico-icone">▦</div>
+
+                <h3>Sistemas Personalizados</h3>
+
+                <p>
+                    Desenvolvimento de sistemas sob medida
+                    para automatizar processos e facilitar
+                    a administração do seu negócio.
+                </p>
+
+                <span class="servico-numero">02</span>
+
+            </div>
+
+            <div class="servico-item">
+
+                <div class="servico-icone">▣</div>
+
+                <h3>Aplicações Web e Mobile</h3>
+
+                <p>
+                    Aplicações digitais funcionais e intuitivas,
+                    desenvolvidas para diferentes dispositivos
+                    e necessidades.
+                </p>
+
+                <span class="servico-numero">03</span>
+
+            </div>
+
+            <div class="servico-item">
+
+                <div class="servico-icone">◈</div>
+
+                <h3>Banco de Dados</h3>
+
+                <p>
+                    Organização, estruturação e gerenciamento
+                    de dados para garantir informações
+                    acessíveis e bem organizadas.
+                </p>
+
+                <span class="servico-numero">04</span>
+
+            </div>
+
+            <div class="servico-item">
+
+                <div class="servico-icone">⚙</div>
+
+                <h3>Manutenção de Sistemas</h3>
+
+                <p>
+                    Atualizações, correções e melhorias
+                    para manter suas aplicações funcionando
+                    corretamente.
+                </p>
+
+                <span class="servico-numero">05</span>
+
+            </div>
+
+            <div class="servico-item">
+
+                <div class="servico-icone">⌘</div>
+
+                <h3>Suporte Tecnológico</h3>
+
+                <p>
+                    Orientação e suporte técnico para auxiliar
+                    na utilização e evolução das suas
+                    soluções digitais.
+                </p>
+
+                <span class="servico-numero">06</span>
+
+            </div>
+
+        </section>
+
+        <!-- PROCESSO DE DESENVOLVIMENTO -->
+        <section class="processo">
+
+            <div class="titulo-processo">
+
+                <span class="etiqueta">● Como Trabalhamos</span>
+
+                <h2>
+                    Da ideia ao <span>resultado.</span>
+                </h2>
+
+                <p>
+                    Um processo organizado para transformar
+                    suas necessidades em soluções reais.
+                </p>
+
+            </div>
+
+            <div class="processo-cards">
+
+                <div class="processo-item">
+
+                    <div class="processo-numero">01</div>
+
+                    <h3>Planejamento</h3>
+
+                    <p>
+                        Entendemos suas necessidades e
+                        definimos os objetivos do projeto.
+                    </p>
+
+                </div>
+
+                <div class="processo-item">
+
+                    <div class="processo-numero">02</div>
+
+                    <h3>Desenvolvimento</h3>
+
+                    <p>
+                        Transformamos o planejamento em
+                        uma solução tecnológica funcional.
+                    </p>
+
+                </div>
+
+                <div class="processo-item">
+
+                    <div class="processo-numero">03</div>
+
+                    <h3>Entrega</h3>
+
+                    <p>
+                        Realizamos os ajustes finais e
+                        entregamos a solução desenvolvida.
+                    </p>
+
+                </div>
+
+                <div class="processo-item">
+
+                    <div class="processo-numero">04</div>
+
+                    <h3>Acompanhamento</h3>
+
+                    <p>
+                        Oferecemos suporte e melhorias
+                        para a evolução do projeto.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAMADA PARA CONTATO -->
+        <section class="contato-servicos" id="contato">
+
+            <div>
+
+                <h2>
+                    Seu próximo projeto começa <span>aqui.</span>
+                </h2>
+
+                <p>
+                    Vamos conversar sobre sua ideia e encontrar
+                    a melhor solução tecnológica.
+                </p>
+
+            </div>
+
+            <a href="mailto:contato@devnexus.com" class="botao-azul">
+                Solicitar Orçamento →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <a href="/" class="logo">
+            &lt;/&gt; Dev<span>Nexus</span>
+        </a>
+
+        <p>
+            © {{ anoAtual }} DevNexus. Todos os direitos reservados.
+        </p>
+
+        <div class="redes">
+            <a href="#">●</a>
+            <a href="#">in</a>
+            <a href="#">▶</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>

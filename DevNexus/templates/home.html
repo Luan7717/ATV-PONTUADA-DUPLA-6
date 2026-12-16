@@ -13,21 +13,21 @@
 
 <body class="body-home">
 
-    <!-- CABEÇALHO DA PÁGINA -->
+    <!-- CABEÇALHO -->
     <header>
-        <nav>
+        <nav class="navbar">
 
             <a href="/" class="logo">
                 &lt;/&gt; Dev<span>Nexus</span>
             </a>
 
-            <!-- BARRA DE NAVEGAÇÃO -->
             <div class="menu">
-                <a href="/" class="ativo">Home</a>
+                <a href="/" class="ativo">Inicio</a>
                 <a href="/sobre">Sobre</a>
-                <a href="/produtos">Produtos</a>
                 <a href="/servicos">Serviços</a>
-                <a href="#contato">Contato</a>
+                <a href="/portfolio">Portfólio</a>
+                <a href="/equipe">Equipe</a>
+                <a href="/contato">Contato</a>
             </div>
 
             <a href="#contato" class="botao-menu">
@@ -37,7 +37,6 @@
         </nav>
     </header>
 
-    <!-- CONTEÚDO PRINCIPAL -->
     <main>
 
         <!-- BANNER PRINCIPAL -->
@@ -56,11 +55,12 @@
                 </h1>
 
                 <p>
-                    Na DevNexus, desenvolvemos softwares de alta
-                    qualidade, escaláveis e sob medida para o seu negócio.
+                    Na DevNexus, desenvolvemos softwares de alta qualidade,
+                    escaláveis e sob medida para o seu negócio.
                 </p>
 
                 <div class="botoes">
+
                     <a href="/servicos" class="botao-azul">
                         Conheça nossos serviços →
                     </a>
@@ -68,13 +68,14 @@
                     <a href="/sobre" class="botao-secundario">
                         ▷ Sobre a DevNexus
                     </a>
+
                 </div>
 
             </div>
 
             <div class="banner-imagem">
                 <img src="{{ url_for('static', filename='img/notebook.png') }}"
-                    alt="Notebook com código de programação">
+                    alt="Notebook com programação">
             </div>
 
         </section>
@@ -84,6 +85,7 @@
 
             <div class="card">
                 <div class="icone">ϟ</div>
+
                 <div>
                     <h3>Alta Performance</h3>
                     <p>Soluções rápidas e eficientes para o seu projeto.</p>
@@ -91,15 +93,17 @@
             </div>
 
             <div class="card">
-                <div class="icone">◇</div>
+                <div class="icone">♢</div>
+
                 <div>
-                    <h3>Segurança</h3>
-                    <p>Seus dados protegidos com as melhores práticas.</p>
+                    <h3>Segurança em Primeiro Lugar</h3>
+                    <p>Seus dados sempre protegidos com as melhores práticas.</p>
                 </div>
             </div>
 
             <div class="card">
                 <div class="icone">&lt;/&gt;</div>
+
                 <div>
                     <h3>Código de Qualidade</h3>
                     <p>Desenvolvimento limpo e escalável.</p>
@@ -108,6 +112,7 @@
 
             <div class="card">
                 <div class="icone">☏</div>
+
                 <div>
                     <h3>Suporte Especializado</h3>
                     <p>Acompanhamento em todas as etapas do projeto.</p>
@@ -116,12 +121,12 @@
 
         </section>
 
-        <!-- SOBRE A EMPRESA -->
+        <!-- SOBRE A DEVNEXUS -->
         <section class="sobre-home">
 
             <div class="sobre-imagem">
                 <img src="{{ url_for('static', filename='img/escritorio.png') }}"
-                    alt="Escritório de desenvolvimento">
+                    alt="Escritório DevNexus">
             </div>
 
             <div class="sobre-texto">
@@ -149,7 +154,7 @@
         </section>
 
         <!-- SERVIÇOS -->
-        <section class="servicos-home" id="servicos">
+        <section class="servicos-home">
 
             <span class="etiqueta">● O que fazemos</span>
 
@@ -163,20 +168,29 @@
 
                 <div class="servico-card">
                     <div class="icone">&lt;/&gt;</div>
-                    <h3>Desenvolvimento Web</h3>
-                    <p>Criação de sites modernos, rápidos e responsivos.</p>
+
+                    <div>
+                        <h3>Desenvolvimento Web</h3>
+                        <p>Criação de sites modernos, rápidos e responsivos.</p>
+                    </div>
                 </div>
 
                 <div class="servico-card">
-                    <div class="icone">▣</div>
-                    <h3>Sistemas Personalizados</h3>
-                    <p>Sistemas desenvolvidos conforme suas necessidades.</p>
+                    <div class="icone">▦</div>
+
+                    <div>
+                        <h3>Sistemas Personalizados</h3>
+                        <p>Soluções sob medida para as necessidades do seu negócio.</p>
+                    </div>
                 </div>
 
                 <div class="servico-card">
-                    <div class="icone">⌘</div>
-                    <h3>Aplicações</h3>
-                    <p>Soluções digitais para facilitar seus processos.</p>
+                    <div class="icone">⚙</div>
+
+                    <div>
+                        <h3>Aplicações</h3>
+                        <p>Aplicações web e mobile para facilitar seu dia a dia.</p>
+                    </div>
                 </div>
 
             </div>
@@ -186,13 +200,15 @@
         <!-- CONTATO -->
         <section class="contato-home" id="contato">
 
-            <h2>
-                Vamos tirar sua ideia do <span>papel?</span>
-            </h2>
+            <div>
+                <h2>
+                    Vamos tirar sua ideia do <span>papel?</span>
+                </h2>
 
-            <p>
-                Entre em contato e vamos desenvolver algo incrível juntos.
-            </p>
+                <p>
+                    Entre em contato e vamos desenvolver algo incrível juntos.
+                </p>
+            </div>
 
             <a href="mailto:contato@devnexus.com" class="botao-azul">
                 Entre em contato →
@@ -202,14 +218,22 @@
 
     </main>
 
-    <!-- RODAPÉ DA PÁGINA -->
+    <!-- RODAPÉ -->
     <footer>
 
         <a href="/" class="logo">
             &lt;/&gt; Dev<span>Nexus</span>
         </a>
 
-        <p>&copy; {{ anoAtual }} - Todos os direitos reservados.</p>
+        <p>
+            © {{ anoAtual }} DevNexus. Todos os direitos reservados.
+        </p>
+
+        <div class="redes">
+            <a href="#">●</a>
+            <a href="#">in</a>
+            <a href="#">▶</a>
+        </div>
 
     </footer>
 
